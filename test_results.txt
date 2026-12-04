@@ -1,0 +1,12 @@
+PASS valid
+PASS wrong name
+PASS Cyrillic
+PASS simplified
+PASS FREE media
+PASS changed number
+PASS long title
+PASS card lines
+PASS timecodes collapsed
+PASS missing number map
+PASS glossary conflict
+11/11 tests passed
